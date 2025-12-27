@@ -1,6 +1,7 @@
 "use client"
 
 import { useState } from "react"
+import Image from "next/image"
 import { Button } from "@/components/ui/button"
 import ContactModal from "@/components/contact-modal"
 
@@ -106,9 +107,32 @@ export default function AboutPage() {
             <span style={{ color: "#6AAFC8" }}>TEAM</span>
           </h2>
           <p className="mb-16 text-xl text-white">Meet the folks who make it happen at AI Makerspace.</p>
-          <div className="grid gap-12 md:grid-cols-2">
-            <div className="text-white">
-              <p className="text-lg">Team member profiles will go here</p>
+          <div className="grid gap-12 md:grid-cols-2 max-w-4xl mx-auto">
+            {/* Kat */}
+            <div className="flex flex-col items-center text-center">
+              <div className="relative w-48 h-48 mb-4 rounded-full overflow-hidden border-2 border-white/10">
+                <Image
+                  src="/images/kat.png"
+                  alt="Kat"
+                  fill
+                  className="object-cover"
+                  sizes="(max-width: 768px) 100vw, 192px"
+                />
+              </div>
+              <h3 className="text-2xl font-bold text-white">KatGPT</h3>
+            </div>
+            {/* Betsy */}
+            <div className="flex flex-col items-center text-center">
+              <div className="relative w-48 h-48 mb-4 rounded-full overflow-hidden border-2 border-white/10">
+                <Image
+                  src="/images/betsy.png"
+                  alt="Betsy"
+                  fill
+                  className="object-cover"
+                  sizes="(max-width: 768px) 100vw, 192px"
+                />
+              </div>
+              <h3 className="text-2xl font-bold text-white">BG</h3>
             </div>
           </div>
         </section>
