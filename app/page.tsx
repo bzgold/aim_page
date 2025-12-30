@@ -19,6 +19,9 @@ export default function AboutPage() {
       {/* Hero Section */}
       <section className="mx-auto max-w-6xl px-6 py-20">
         <div className="text-center">
+          <p className="mb-4 text-lg font-semibold uppercase tracking-wider" style={{ color: "#6AAFC8" }}>
+            From AI strike team to AI at scale.
+          </p>
           <h1 className="mb-6 text-5xl font-bold leading-tight text-white md:text-7xl font-serif">
             Transform Your Company with{" "}
             <span style={{ color: "#6AAFC8" }}>AI Expertise</span>
