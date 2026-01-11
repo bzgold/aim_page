@@ -4,6 +4,7 @@ import { useState } from "react"
 import Image from "next/image"
 import { Button } from "@/components/ui/button"
 import ContactModal from "@/components/contact-modal"
+import { Linkedin, Twitter, Youtube, FileText } from "lucide-react"
 
 export default function AboutPage() {
   const [isContactModalOpen, setIsContactModalOpen] = useState(false)
@@ -13,6 +14,14 @@ export default function AboutPage() {
       <header className="border-b border-white/10 px-6 py-6">
         <div className="mx-auto flex max-w-7xl items-center justify-between">
           <img src="/images/aims-banner-1-3.png" alt="AI MAKERSPACE" className="h-16" />
+          <Button
+            size="default"
+            className="font-semibold transition-all hover:scale-105"
+            style={{ backgroundColor: "#6AAFC8", color: "#000" }}
+            onClick={() => setIsContactModalOpen(true)}
+          >
+            Book with us now
+          </Button>
         </div>
       </header>
 
@@ -20,128 +29,23 @@ export default function AboutPage() {
       <section className="mx-auto max-w-6xl px-6 py-20">
         <div className="text-center">
           <p className="mb-4 text-lg font-semibold uppercase tracking-wider" style={{ color: "#6AAFC8" }}>
-            From AI strike team to AI at scale.
+            Your AI Strike Team to Build, Ship, and Scale
           </p>
           <h1 className="mb-6 text-5xl font-bold leading-tight text-white md:text-7xl font-serif">
             Transform Your Company with{" "}
             <span style={{ color: "#6AAFC8" }}>AI Expertise</span>
           </h1>
           <p className="mx-auto mb-12 max-w-3xl text-xl leading-relaxed text-white/90">
-            From custom AI solutions to comprehensive team training, we partner with companies to build AI capabilities
-            that deliver measurable results. Choose the path that fits your goals.
+            Many AI efforts stall when moving from prototype to production due to reliability, integration, and ownership challenges. We bridge that gap by shipping production AI systems, enabling teams, and driving measurable results.
           </p>
         </div>
       </section>
 
-      {/* Purpose and Mission Section */}
+      {/* Main Content */}
       <main className="mx-auto max-w-6xl px-6">
-        {/* Purpose Section */}
-        <section className="py-16">
-          <h2 className="mb-8 text-6xl font-bold leading-tight font-serif">
-            <span className="text-white">OUR </span>
-            <span style={{ color: "#6AAFC8" }}>PURPOSE</span>
-          </h2>
-          <p className="text-xl leading-relaxed text-white">
-            AI shouldn't be locked away in a black box. Our purpose is to open up AI expertise—making it accessible,
-            understandable, and actionable for <span style={{ color: "#6AAFC8" }}>every company and every team member</span>. 
-            When your people understand AI, they can build solutions that truly serve your business, delight your customers, and secure your future.
-          </p>
-        </section>
-
-        {/* Mission Section */}
-        <section className="py-16">
-          <h2 className="mb-8 text-6xl font-bold leading-tight font-serif">
-            <span className="text-white">OUR </span>
-            <span style={{ color: "#6AAFC8" }}>MISSION</span>
-          </h2>
-          <p className="text-xl leading-relaxed text-white">
-            We're on a mission to bridge the gap between AI potential and business reality. Every company deserves AI
-            capabilities that work—not just in theory, but in practice. We partner with you to build solutions that
-            integrate seamlessly, scale effectively, and deliver value consistently.
-          </p>
-        </section>
-
-        {/* Values Section */}
-        <section className="py-16">
-          <h2 className="mb-12 text-6xl font-bold leading-tight font-serif">
-            <span className="text-white">OUR </span>
-            <span style={{ color: "#6AAFC8" }}>VALUES</span>
-          </h2>
-          <div className="grid gap-8 md:grid-cols-2">
-            <div className="rounded-lg border p-6" style={{ borderColor: "rgba(106, 175, 200, 0.2)", backgroundColor: "#1a1a1a" }}>
-              <div className="mb-3 text-3xl">📚</div>
-              <h3 className="mb-2 text-xl font-bold text-white">Results-Driven Learning</h3>
-              <p className="text-lg leading-relaxed text-white/80">
-                Every training program connects directly to business outcomes. We teach what works in production, not
-                just what sounds good in theory.
-              </p>
-            </div>
-            <div className="rounded-lg border p-6" style={{ borderColor: "rgba(106, 175, 200, 0.2)", backgroundColor: "#1a1a1a" }}>
-              <div className="mb-3 text-3xl">🏗️</div>
-              <h3 className="mb-2 text-xl font-bold text-white">Production-Ready Focus</h3>
-              <p className="text-lg leading-relaxed text-white/80">
-                We build solutions that work in the real world. Every project is designed to deploy, scale, and deliver
-                value from day one.
-              </p>
-            </div>
-            <div className="rounded-lg border p-6" style={{ borderColor: "rgba(106, 175, 200, 0.2)", backgroundColor: "#1a1a1a" }}>
-              <div className="mb-3 text-3xl">🍋</div>
-              <h3 className="mb-2 text-xl font-bold text-white">Clarity Over Complexity</h3>
-              <p className="text-lg leading-relaxed text-white/80">
-                We break down complex AI concepts into clear, actionable steps. Your team learns faster and applies
-                knowledge immediately.
-              </p>
-            </div>
-            <div className="rounded-lg border p-6" style={{ borderColor: "rgba(106, 175, 200, 0.2)", backgroundColor: "#1a1a1a" }}>
-              <div className="mb-3 text-3xl">🤝</div>
-              <h3 className="mb-2 text-xl font-bold text-white">Long-Term Partnership</h3>
-              <p className="text-lg leading-relaxed text-white/80">
-                We're invested in your success beyond the project timeline. Our goal is to help you build sustainable,
-                self-sufficient AI capabilities.
-              </p>
-            </div>
-          </div>
-        </section>
-
-        {/* Team Section */}
-        <section className="py-16">
-          <h2 className="mb-4 text-6xl font-bold leading-tight font-serif">
-            <span className="text-white">OUR </span>
-            <span style={{ color: "#6AAFC8" }}>TEAM</span>
-          </h2>
-          <p className="mb-16 text-xl text-white">Meet the folks who make it happen at AI Makerspace.</p>
-          <div className="grid gap-12 md:grid-cols-2 max-w-4xl mx-auto">
-            {/* Kat */}
-            <div className="flex flex-col items-center text-center">
-              <div className="relative w-48 h-48 mb-4 rounded-full overflow-hidden border-2 border-white/10">
-                <Image
-                  src="/images/kat.png"
-                  alt="Kat"
-                  fill
-                  className="object-cover"
-                  sizes="(max-width: 768px) 100vw, 192px"
-                />
-              </div>
-              <h3 className="text-2xl font-bold text-white">KatGPT</h3>
-            </div>
-            {/* Betsy */}
-            <div className="flex flex-col items-center text-center">
-              <div className="relative w-48 h-48 mb-4 rounded-full overflow-hidden border-2 border-white/10">
-                <Image
-                  src="/images/betsy.png"
-                  alt="Betsy"
-                  fill
-                  className="object-cover"
-                  sizes="(max-width: 768px) 100vw, 192px"
-                />
-              </div>
-              <h3 className="text-2xl font-bold text-white">BG</h3>
-            </div>
-          </div>
-        </section>
 
         <section className="py-16">
-          <h2 className="mb-4 text-6xl font-bold leading-tight font-serif">
+          <h2 className="mb-4 text-5xl font-bold leading-tight text-white md:text-7xl font-serif">
             <span className="text-white">WHAT WE CAN </span>
             <span style={{ color: "#6AAFC8" }}>DO</span>
           </h2>
@@ -302,6 +206,79 @@ export default function AboutPage() {
                   <span>Long-term partnership & support</span>
                 </li>
               </ul>
+            </div>
+          </div>
+        </section>
+
+        {/* Team Section */}
+        <section className="py-16">
+          <h2 className="mb-4 text-5xl font-bold leading-tight text-white md:text-7xl font-serif">
+            <span className="text-white">OUR </span>
+            <span style={{ color: "#6AAFC8" }}>TEAM</span>
+          </h2>
+          <p className="mb-16 text-xl text-white">Meet the folks who make it happen at AI Makerspace.</p>
+          <div className="grid gap-8 md:grid-cols-2 max-w-5xl mx-auto">
+            {/* Kat */}
+            <div className="flex flex-col items-center text-center bg-[#1a1a1a] rounded-lg border border-white/10 p-6">
+              <div className="relative w-64 h-64 mb-6 rounded-lg overflow-hidden">
+                <Image
+                  src="/images/kat.png"
+                  alt="Kat"
+                  fill
+                  className="object-cover"
+                  sizes="(max-width: 768px) 100vw, 256px"
+                />
+              </div>
+              <h3 className="text-2xl font-bold text-white mb-2">KatGPT</h3>
+              <p className="text-sm font-medium uppercase tracking-wider text-[#6AAFC8] mb-4">Co-Founder</p>
+              <Button
+                className="mb-6 bg-gradient-to-r from-[#6AAFC8] to-[#5a9fb8] text-black font-semibold hover:opacity-90"
+                onClick={() => setIsContactModalOpen(true)}
+              >
+                Read My Story
+              </Button>
+              <div className="flex gap-3">
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="w-10 h-10 flex items-center justify-center bg-white/10 rounded hover:bg-white/20 transition-colors">
+                  <Linkedin className="w-5 h-5 text-white" />
+                </a>
+                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="w-10 h-10 flex items-center justify-center bg-white/10 rounded hover:bg-white/20 transition-colors">
+                  <Twitter className="w-5 h-5 text-white" />
+                </a>
+                <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" className="w-10 h-10 flex items-center justify-center bg-white/10 rounded hover:bg-white/20 transition-colors">
+                  <Youtube className="w-5 h-5 text-white" />
+                </a>
+                <a href="mailto:katg@eve-insight.ai" className="w-10 h-10 flex items-center justify-center bg-white/10 rounded hover:bg-white/20 transition-colors">
+                  <FileText className="w-5 h-5 text-white" />
+                </a>
+              </div>
+            </div>
+            {/* Betsy */}
+            <div className="flex flex-col items-center text-center bg-[#1a1a1a] rounded-lg border border-white/10 p-6">
+              <div className="relative w-64 h-64 mb-6 rounded-lg overflow-hidden">
+                <Image
+                  src="/images/betsy.png"
+                  alt="Betsy"
+                  fill
+                  className="object-cover"
+                  sizes="(max-width: 768px) 100vw, 256px"
+                />
+              </div>
+              <h3 className="text-2xl font-bold text-white mb-2">BG</h3>
+              <p className="text-sm font-medium uppercase tracking-wider text-[#6AAFC8] mb-4">Co-Founder</p>
+              <div className="flex gap-3 mb-6">
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="w-10 h-10 flex items-center justify-center bg-white/10 rounded hover:bg-white/20 transition-colors">
+                  <Linkedin className="w-5 h-5 text-white" />
+                </a>
+                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="w-10 h-10 flex items-center justify-center bg-white/10 rounded hover:bg-white/20 transition-colors">
+                  <Twitter className="w-5 h-5 text-white" />
+                </a>
+                <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" className="w-10 h-10 flex items-center justify-center bg-white/10 rounded hover:bg-white/20 transition-colors">
+                  <Youtube className="w-5 h-5 text-white" />
+                </a>
+                <a href="mailto:betg@eve-insight.ai" className="w-10 h-10 flex items-center justify-center bg-white/10 rounded hover:bg-white/20 transition-colors">
+                  <FileText className="w-5 h-5 text-white" />
+                </a>
+              </div>
             </div>
           </div>
         </section>
