@@ -45,7 +45,7 @@ export default function AboutPage() {
       <main className="mx-auto max-w-6xl px-6">
 
         <section className="py-16">
-          <h2 className="mb-4 text-5xl font-bold leading-tight text-white md:text-7xl font-serif">
+          <h2 className="mb-4 text-4xl font-bold leading-tight text-white md:text-6xl font-serif">
             <span className="text-white">WHAT WE CAN </span>
             <span style={{ color: "#6AAFC8" }}>DO</span>
           </h2>
@@ -217,6 +217,101 @@ export default function AboutPage() {
             <span style={{ color: "#6AAFC8" }}>TEAM</span>
           </h2>
           <p className="mb-16 text-xl text-white">Meet the folks who make it happen at AI Makerspace.</p>
+          
+          {/* First Row: Greg, Wiz, Jacops */}
+          <div className="grid gap-8 md:grid-cols-3 max-w-6xl mx-auto mb-8">
+            {/* Greg */}
+            <div className="flex flex-col items-center text-center bg-[#1a1a1a] rounded-lg border border-white/10 p-6">
+              <div className="relative w-64 h-64 mb-6 rounded-lg overflow-hidden">
+                <Image
+                  src="/images/greg.jpeg"
+                  alt="Dr. Greg Loughnane"
+                  fill
+                  className="object-cover"
+                  sizes="(max-width: 768px) 100vw, 256px"
+                />
+              </div>
+              <h3 className="text-2xl font-bold text-white mb-2">"Dr. Greg" Loughnane</h3>
+              <p className="text-sm font-medium uppercase tracking-wider text-[#6AAFC8] mb-4">Co-Founder & CEO</p>
+              <Button
+                className="mb-6 bg-gradient-to-r from-[#6AAFC8] to-[#5a9fb8] text-black font-semibold hover:opacity-90"
+                asChild
+              >
+                <a href="https://aimakerspace.io/dr-greg/" target="_blank" rel="noopener noreferrer">
+                  Read My Story
+                </a>
+              </Button>
+              <div className="flex gap-3 mb-3">
+                <a href="https://www.linkedin.com/in/gregloughnane/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 flex items-center justify-center bg-white/10 rounded hover:bg-white/20 transition-colors">
+                  <Linkedin className="w-5 h-5 text-white" />
+                </a>
+                <a href="https://www.youtube.com/@GregOnLock" target="_blank" rel="noopener noreferrer" className="w-10 h-10 flex items-center justify-center bg-white/10 rounded hover:bg-white/20 transition-colors">
+                  <Youtube className="w-5 h-5 text-white" />
+                </a>
+                <a href="https://unautomatable.substack.com/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 flex items-center justify-center bg-white/10 rounded hover:bg-white/20 transition-colors">
+                  <FileText className="w-5 h-5 text-white" />
+                </a>
+              </div>
+              <a href="mailto:greg@aimakerspace.io" className="text-[#6AAFC8] hover:underline text-sm">
+                greg@aimakerspace.io
+              </a>
+            </div>
+            {/* Wiz */}
+            <div className="flex flex-col items-center text-center bg-[#1a1a1a] rounded-lg border border-white/10 p-6">
+              <div className="relative w-64 h-64 mb-6 rounded-lg overflow-hidden">
+                <Image
+                  src="/images/wiz.jpg"
+                  alt="Chris The Wiz Alexiuk"
+                  fill
+                  className="object-cover"
+                  sizes="(max-width: 768px) 100vw, 256px"
+                />
+              </div>
+              <h3 className="text-2xl font-bold text-white mb-2">Chris "The Wiz" Alexiuk</h3>
+              <p className="text-sm font-medium uppercase tracking-wider text-[#6AAFC8] mb-4">Co-Founder & CTO</p>
+              <div className="flex gap-3 mb-3">
+                <a href="https://x.com/llm_wizard" target="_blank" rel="noopener noreferrer" className="w-10 h-10 flex items-center justify-center bg-white/10 rounded hover:bg-white/20 transition-colors">
+                  <Twitter className="w-5 h-5 text-white" />
+                </a>
+                <a href="https://www.linkedin.com/in/csalexiuk/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 flex items-center justify-center bg-white/10 rounded hover:bg-white/20 transition-colors">
+                  <Linkedin className="w-5 h-5 text-white" />
+                </a>
+                <a href="https://www.youtube.com/@chrisalexiuk" target="_blank" rel="noopener noreferrer" className="w-10 h-10 flex items-center justify-center bg-white/10 rounded hover:bg-white/20 transition-colors">
+                  <Youtube className="w-5 h-5 text-white" />
+                </a>
+                <a href="https://www.alexi.uk/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 flex items-center justify-center bg-white/10 rounded hover:bg-white/20 transition-colors">
+                  <FileText className="w-5 h-5 text-white" />
+                </a>
+              </div>
+              <a href="mailto:chris@alexi.uk" className="text-[#6AAFC8] hover:underline text-sm">
+                chris@alexi.uk
+              </a>
+            </div>
+            {/* Jacops */}
+            <div className="flex flex-col items-center text-center bg-[#1a1a1a] rounded-lg border border-white/10 p-6">
+              <div className="relative w-64 h-64 mb-6 rounded-lg overflow-hidden">
+                <Image
+                  src="/images/jacops.jpg"
+                  alt="Jacob Jacops Kilpatrick"
+                  fill
+                  className="object-cover"
+                  sizes="(max-width: 768px) 100vw, 256px"
+                />
+              </div>
+              <h3 className="text-2xl font-bold text-white mb-2">Jacob "Jacops" Kilpatrick</h3>
+              <p className="text-sm font-medium uppercase tracking-wider text-[#6AAFC8] mb-4">Course Operations Lead</p>
+              <div className="flex gap-3 mb-3">
+                <a href="https://www.linkedin.com/in/jacobkilpatrickai/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 flex items-center justify-center bg-white/10 rounded hover:bg-white/20 transition-colors">
+                  <Linkedin className="w-5 h-5 text-white" />
+                </a>
+              </div>
+              <a href="mailto:jacob@aimakerspace.io" className="text-[#6AAFC8] hover:underline text-sm">
+                jacob@aimakerspace.io
+              </a>
+            </div>
+          </div>
+
+          {/* Second Row: Kat and Betsy */}
           <div className="grid gap-8 md:grid-cols-2 max-w-5xl mx-auto">
             {/* Kat */}
             <div className="flex flex-col items-center text-center bg-[#1a1a1a] rounded-lg border border-white/10 p-6">
@@ -225,32 +320,20 @@ export default function AboutPage() {
                   src="/images/kat.png"
                   alt="Kat"
                   fill
-                  className="object-cover"
+                  className="object-cover grayscale"
                   sizes="(max-width: 768px) 100vw, 256px"
                 />
               </div>
               <h3 className="text-2xl font-bold text-white mb-2">KatGPT</h3>
-              <p className="text-sm font-medium uppercase tracking-wider text-[#6AAFC8] mb-4">Co-Founder</p>
-              <Button
-                className="mb-6 bg-gradient-to-r from-[#6AAFC8] to-[#5a9fb8] text-black font-semibold hover:opacity-90"
-                onClick={() => setIsContactModalOpen(true)}
-              >
-                Read My Story
-              </Button>
-              <div className="flex gap-3">
-                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="w-10 h-10 flex items-center justify-center bg-white/10 rounded hover:bg-white/20 transition-colors">
+              <p className="text-sm font-medium uppercase tracking-wider text-[#6AAFC8] mb-4">Lead</p>
+              <div className="flex gap-3 mb-3">
+                <a href="https://www.linkedin.com/in/katerina-gawthorpe/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 flex items-center justify-center bg-white/10 rounded hover:bg-white/20 transition-colors">
                   <Linkedin className="w-5 h-5 text-white" />
                 </a>
-                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="w-10 h-10 flex items-center justify-center bg-white/10 rounded hover:bg-white/20 transition-colors">
-                  <Twitter className="w-5 h-5 text-white" />
-                </a>
-                <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" className="w-10 h-10 flex items-center justify-center bg-white/10 rounded hover:bg-white/20 transition-colors">
-                  <Youtube className="w-5 h-5 text-white" />
-                </a>
-                <a href="mailto:katg@eve-insight.ai" className="w-10 h-10 flex items-center justify-center bg-white/10 rounded hover:bg-white/20 transition-colors">
-                  <FileText className="w-5 h-5 text-white" />
-                </a>
               </div>
+              <a href="mailto:katg@eve-insight.ai" className="text-[#6AAFC8] hover:underline text-sm">
+                katg@eve-insight.ai
+              </a>
             </div>
             {/* Betsy */}
             <div className="flex flex-col items-center text-center bg-[#1a1a1a] rounded-lg border border-white/10 p-6">
@@ -259,26 +342,20 @@ export default function AboutPage() {
                   src="/images/betsy.png"
                   alt="Betsy"
                   fill
-                  className="object-cover"
+                  className="object-cover grayscale"
                   sizes="(max-width: 768px) 100vw, 256px"
                 />
               </div>
-              <h3 className="text-2xl font-bold text-white mb-2">BG</h3>
-              <p className="text-sm font-medium uppercase tracking-wider text-[#6AAFC8] mb-4">Co-Founder</p>
-              <div className="flex gap-3 mb-6">
-                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="w-10 h-10 flex items-center justify-center bg-white/10 rounded hover:bg-white/20 transition-colors">
+              <h3 className="text-2xl font-bold text-white mb-2">BBG</h3>
+              <p className="text-sm font-medium uppercase tracking-wider text-[#6AAFC8] mb-4">Lead</p>
+              <div className="flex gap-3 mb-3">
+                <a href="https://www.linkedin.com/in/betsybgold/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 flex items-center justify-center bg-white/10 rounded hover:bg-white/20 transition-colors">
                   <Linkedin className="w-5 h-5 text-white" />
                 </a>
-                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="w-10 h-10 flex items-center justify-center bg-white/10 rounded hover:bg-white/20 transition-colors">
-                  <Twitter className="w-5 h-5 text-white" />
-                </a>
-                <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" className="w-10 h-10 flex items-center justify-center bg-white/10 rounded hover:bg-white/20 transition-colors">
-                  <Youtube className="w-5 h-5 text-white" />
-                </a>
-                <a href="mailto:betg@eve-insight.ai" className="w-10 h-10 flex items-center justify-center bg-white/10 rounded hover:bg-white/20 transition-colors">
-                  <FileText className="w-5 h-5 text-white" />
-                </a>
               </div>
+              <a href="mailto:betg@eve-insight.ai" className="text-[#6AAFC8] hover:underline text-sm">
+                betg@eve-insight.ai
+              </a>
             </div>
           </div>
         </section>
