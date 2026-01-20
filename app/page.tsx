@@ -11,21 +11,6 @@ export default function AboutPage() {
   return (
     <div className="min-h-screen bg-black">
       {/* Hero Section */}
-      <header className="border-b border-white/10 px-6 py-6">
-        <div className="mx-auto flex max-w-7xl items-center justify-between">
-          <img src="/images/aims-banner-1-3.png" alt="AI MAKERSPACE" className="h-16" />
-          <Button
-            size="default"
-            className="font-semibold transition-all hover:scale-105"
-            style={{ backgroundColor: "#6AAFC8", color: "#000" }}
-            onClick={() => setIsContactModalOpen(true)}
-          >
-            Book with us now
-          </Button>
-        </div>
-      </header>
-
-      {/* Hero Section */}
       <section className="mx-auto max-w-6xl px-6 py-20">
         <div className="text-center">
           <p className="mb-4 text-lg font-semibold uppercase tracking-wider" style={{ color: "#6AAFC8" }}>
@@ -35,9 +20,19 @@ export default function AboutPage() {
             Transform Your Company with{" "}
             <span style={{ color: "#6AAFC8" }}>AI Expertise</span>
           </h1>
-          <p className="mx-auto mb-12 max-w-3xl text-xl leading-relaxed text-white/90">
+          <p className="mx-auto mb-8 max-w-3xl text-xl leading-relaxed text-white/90">
             Many AI efforts stall when moving from prototype to production due to reliability, integration, and ownership challenges. We bridge that gap by shipping production AI systems, enabling teams, and driving measurable results.
           </p>
+          <div className="mb-12">
+            <Button
+              size="lg"
+              className="text-lg font-semibold py-6 px-8 transition-all hover:scale-105"
+              style={{ backgroundColor: "#6AAFC8", color: "#000" }}
+              onClick={() => setIsContactModalOpen(true)}
+            >
+              Book with us now
+            </Button>
+          </div>
         </div>
       </section>
 
@@ -218,8 +213,8 @@ export default function AboutPage() {
           </h2>
           <p className="mb-16 text-xl text-white">Meet the folks who make it happen at AI Makerspace.</p>
           
-          {/* First Row: Greg, Wiz, Jacops */}
-          <div className="grid gap-8 md:grid-cols-3 max-w-6xl mx-auto mb-8">
+          {/* First Row: Greg, Wiz */}
+          <div className="grid gap-8 md:grid-cols-2 max-w-5xl mx-auto mb-8">
             {/* Greg */}
             <div className="flex flex-col items-center text-center bg-[#1a1a1a] rounded-lg border border-white/10 p-6">
               <div className="relative w-64 h-64 mb-6 rounded-lg overflow-hidden">
@@ -283,31 +278,6 @@ export default function AboutPage() {
                   <FileText className="w-5 h-5 text-white" />
                 </a>
               </div>
-              <a href="mailto:chris@alexi.uk" className="text-[#6AAFC8] hover:underline text-sm">
-                chris@alexi.uk
-              </a>
-            </div>
-            {/* Jacops */}
-            <div className="flex flex-col items-center text-center bg-[#1a1a1a] rounded-lg border border-white/10 p-6">
-              <div className="relative w-64 h-64 mb-6 rounded-lg overflow-hidden">
-                <Image
-                  src="/images/jacops.jpg"
-                  alt="Jacob Jacops Kilpatrick"
-                  fill
-                  className="object-cover"
-                  sizes="(max-width: 768px) 100vw, 256px"
-                />
-              </div>
-              <h3 className="text-2xl font-bold text-white mb-2">Jacob "Jacops" Kilpatrick</h3>
-              <p className="text-sm font-medium uppercase tracking-wider text-[#6AAFC8] mb-4">Course Operations Lead</p>
-              <div className="flex gap-3 mb-3">
-                <a href="https://www.linkedin.com/in/jacobkilpatrickai/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 flex items-center justify-center bg-white/10 rounded hover:bg-white/20 transition-colors">
-                  <Linkedin className="w-5 h-5 text-white" />
-                </a>
-              </div>
-              <a href="mailto:jacob@aimakerspace.io" className="text-[#6AAFC8] hover:underline text-sm">
-                jacob@aimakerspace.io
-              </a>
             </div>
           </div>
 
@@ -325,7 +295,7 @@ export default function AboutPage() {
                 />
               </div>
               <h3 className="text-2xl font-bold text-white mb-2">KatGPT</h3>
-              <p className="text-sm font-medium uppercase tracking-wider text-[#6AAFC8] mb-4">Lead</p>
+              <p className="text-sm font-medium uppercase tracking-wider text-[#6AAFC8] mb-4">Lead, AI Implementation</p>
               <div className="flex gap-3 mb-3">
                 <a href="https://www.linkedin.com/in/katerina-gawthorpe/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 flex items-center justify-center bg-white/10 rounded hover:bg-white/20 transition-colors">
                   <Linkedin className="w-5 h-5 text-white" />
@@ -342,12 +312,13 @@ export default function AboutPage() {
                   src="/images/betsy.png"
                   alt="Betsy"
                   fill
-                  className="object-cover grayscale"
+                  className="object-cover grayscale scale-125"
+                  style={{ objectPosition: 'center' }}
                   sizes="(max-width: 768px) 100vw, 256px"
                 />
               </div>
               <h3 className="text-2xl font-bold text-white mb-2">BBG</h3>
-              <p className="text-sm font-medium uppercase tracking-wider text-[#6AAFC8] mb-4">Lead</p>
+              <p className="text-sm font-medium uppercase tracking-wider text-[#6AAFC8] mb-4">Lead, AI Strategy</p>
               <div className="flex gap-3 mb-3">
                 <a href="https://www.linkedin.com/in/betsybgold/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 flex items-center justify-center bg-white/10 rounded hover:bg-white/20 transition-colors">
                   <Linkedin className="w-5 h-5 text-white" />
