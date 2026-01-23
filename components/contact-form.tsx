@@ -93,7 +93,7 @@ export default function ContactForm({ isOpen, onClose, onBack }: ContactFormProp
 
       // Prepare email template parameters
       // Note: In your EmailJS template, use {{name}}, {{email}}, {{subject}}, {{message}}
-      // Set "To Email" in your EmailJS template settings to: betg@eve-insight.ai
+      // Set "To Email" in your EmailJS template settings to: betsy@aimakerspace.io
       const templateParams = {
         name: formData.name,
         email: formData.email,

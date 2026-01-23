@@ -324,8 +324,8 @@ export default function AboutPage() {
                   <Linkedin className="w-5 h-5 text-white" />
                 </a>
               </div>
-              <a href="mailto:betg@eve-insight.ai" className="text-[#6AAFC8] hover:underline text-sm">
-                betg@eve-insight.ai
+              <a href="mailto:betsy@aimakerspace.io" className="text-[#6AAFC8] hover:underline text-sm">
+                betsy@aimakerspace.io
               </a>
             </div>
           </div>
